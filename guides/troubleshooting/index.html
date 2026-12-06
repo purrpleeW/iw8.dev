@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IW8-Mod Docs - Troubleshooting</title>
+  <title>Nebula Docs - Troubleshooting</title>
   <link rel="stylesheet" href="../../assets/css/style.css" />
-  <link rel="icon" type="image/png" href="../../assets/images/iw8mod-icon.jpg" />
+  <link rel="icon" type="image/png" href="../../assets/images/nebula-icon.jpg" />
 </head>
 
 <body>
@@ -14,7 +14,7 @@
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-inner">
         <a class="brand" href="../">
-          <img class="brand-mark brand-logo" src="../../assets/images/iw8mod-icon.jpg" alt="IW8-Mod logo" />
+          <img class="brand-mark brand-logo" src="../../assets/images/nebula-icon.jpg" alt="Nebula logo" />
           <div>
             <strong>IW8-Mod</strong>
             <small>Docs & Tutorials</small>
@@ -41,7 +41,6 @@
             </button>
             <div class="nav-group-links">
               <a class="nav-link" href="../../installation/manual/">Manual</a>
-              <a class="nav-link" href="../../installation/zerolauncher/">Using ZeroLauncher</a>
             </div>
           </div>
 
@@ -79,7 +78,7 @@
 
         <h2>Common Problems</h2>
         <ul>
-          <li>The mod does not launch (Python closes, or launcher fails to launch the game)</li>
+          <li>The mod does not launch (Terminal or game window closes)</li>
           <li>Files are missing or corrupted</li>
           <li>"Unable to initialize online services"</li>
           <li>Error when entering a match (crash, dev error, or kick)</li>
@@ -89,11 +88,10 @@
         <ol>
           <li>Confirm that your system matches the mod and game requirements.</li>
           <li>Confirm you are using a supported game version.</li>
-          <li>Be sure that your game is installed on a simple path (e.g. <code>C:\Games\ModernWarfare</code>).</li>
+          <li>Be sure that your game is installed on a simple path (e.g. <code>C:\Games\Modern Warfare</code>).</li>
           <li>Be sure that you have Windows administrator permissions.</li>
           <li>Read any error messages or console output carefully.</li>
-          <li>Be sure that you are not using any faulty script.</li>
-          <li>Confirm you are connected to the Radmin VPN network if required.</li>
+          <li>If you're using a community creation, contact the author for support.</li>
         </ol>
 
         <h2>Launch Issues</h2>
@@ -107,9 +105,9 @@
         <p><strong>Fix:</strong></p>
         <ol>
           <li>Move the game to a simple directory (e.g. <code>C:\Games\ModernWarfare</code>)</li>
-          <li>Delete the <code>iw8-mod</code> folder inside the game directory (if it's there)</li>
-          <li>Delete and download version.dll again.</li>
-          <li>Reboot your PC.</li>
+          <li>Delete the <code>mod</code> folder inside the game directory (if it's there)</li>
+          <li>Delete and download the mod dll again.</li>
+          <li>Reboot your system.</li>
         </ol>
 
         <h2>Missing DLL Errors</h2>
@@ -158,23 +156,16 @@
           <li>Make sure all the files are present</li>
         </ol>
 
-        <h2>Launcher and Download Issues</h2>
+        <h2>Download Issues</h2>
 
-        <p><strong>General download issues</strong></p>
+        <p><strong>General game download issues</strong></p>
         <ul>
-          <li>Try a different browser</li>
-          <li>Use a download manager (eg. JDownloader 2)</li>
+          <li>Try a different browser.</li>
+          <li>Use a download manager (eg. <a href="https://jdownloader.org/jdownloader2"><u>J Downloader 2</u></a>)</li>
           <li>If your ISP is blocking the traffick, you need to use a VPN, Proxy, or DNS.</li>
-          <li>If it persists, it might just be your connection or device</li>
+          <li>If it persists, it might just be your connection or device.</li>
+          <em>Note: Programs and game mirrors mentioned are not affiliated with us and any issue with it should be directed to their support.</em>
         </ul>
-
-        <p><strong>CDN/Server/Network error</strong></p>
-        <ul>
-          <li>Try again later</li>
-          <li>If your ISP is blocking the traffick, you need to use a VPN, Proxy, or DNS.</li>
-          <li>If it persists, download files from a different place (manual install).</li>
-        </ul>
-
         <h2>Game-Specific Issues</h2>
 
         <p><strong>Dev Error 907</strong></p>
@@ -199,11 +190,7 @@
           <li>If that dosen't work, it means that your CPU is not compatible with AVX2, therefore, the mod.</li>
         </ul>        
 
-        <h2>Game-Specific Issues (S4-Mod only)</h2>
-        <p><strong>Black frontend (menu background).</strong></p>
-        <ul>
-          <li>Run the command <code>openmenu mainmenuoffline</code>, press LOCAL MP, back out to the main menu, then go back into LOCAL MP.</li>
-        </ul>   
+        <h2>Game-Specific Issues (S4-Mod)</h2>
 
         <p><strong>Can't change Zombies operators/watches.</strong></p>
         <ul>

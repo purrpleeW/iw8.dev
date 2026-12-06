@@ -46,7 +46,7 @@ const DOCS_INDEX = [
   {
     title: "Home",
     path: "",
-    keywords: "iw8-mod docs homepage overview tutorials installation guides support",
+    keywords: "Nebula Docs homepage overview tutorials installation guides support",
     section: "Overview",
   },
   {
@@ -65,12 +65,6 @@ const DOCS_INDEX = [
     title: "Manual Installation",
     path: "installation/manual/",
     keywords: "manual install python _start_game_.py dll files game folder setup",
-    section: "Installation",
-  },
-  {
-    title: "Using ZeroLauncher",
-    path: "installation/zerolauncher/",
-    keywords: "zerolauncher launcher install download launch easy setup driver",
     section: "Installation",
   },
   {
